@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "icecream-manager"
+version = "1.0.0"
+description = "A premium ice cream business application"
+authors = ["Zachary <zachary@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+django = "^3.1.7"
+
+[tool.poetry.scripts]
+start = "python hello/icecream_manager.py runserver"
